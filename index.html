@@ -1189,6 +1189,26 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 .ct7 .strip{margin-top:4rem}
 .toast{position:fixed;left:50%;bottom:calc(5.4rem + env(safe-area-inset-bottom,0px));z-index:60;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff;color:#0a1f3c;border:2px solid #0a1f3c;padding:.65rem 1rem;font:700 14px var(--sans);box-shadow:4px 4px 0 #ff9a6c;transition:opacity .2s,transform .2s;max-width:90vw}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+
+.proj[hidden],.work-pane[hidden],.tstatus[hidden]{display:none}
+.pj{display:grid;gap:1rem;margin:1.8rem 0 2rem}@media(min-width:700px){.pj{grid-template-columns:1fr 1fr}}
+.pjc{all:unset;box-sizing:border-box;cursor:pointer;display:grid;gap:.4rem;align-content:start;padding:1.15rem 1.2rem 1.2rem;border:2px solid var(--line);background:var(--card);position:relative;transition:border-color .2s,box-shadow .2s,transform .2s}
+.pjc:hover{border-color:var(--ink);transform:translate(-1px,-1px)}.pjc.on{border-color:var(--ink);box-shadow:6px 6px 0 var(--steel)}
+.pjc:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.pjc .mono{color:var(--steel)}.pjc strong{font:800 1.3rem/1.2 var(--sans);letter-spacing:-.035em}.pjc .ts{color:var(--mute);font-size:14px}
+.pjc .stamps{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem}.pjc .stamp{margin:0;font-size:.85rem;padding:.2rem .45rem}
+.pjc.on::after{content:"Viewing";position:absolute;right:1rem;top:1rem;font:500 10px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:.2rem .5rem}
+.ptabs{display:flex;gap:.5rem;margin:1.4rem 0 .4rem;flex-wrap:wrap}
+.ptabs button{all:unset;box-sizing:border-box;cursor:pointer;padding:.6rem 1rem;border:2px solid var(--ink);font:800 13px var(--sans);letter-spacing:-.01em;transition:background .15s,color .15s}
+.ptabs button:hover{background:var(--line)}.ptabs button.on{background:var(--ink);color:var(--paper)}.ptabs button:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.stamp.d{color:var(--ink);border-color:var(--ink);border-style:dashed;background:transparent}
+.rolebar{display:flex;gap:1rem;align-items:flex-start;flex-wrap:wrap;border:2px solid var(--ink);padding:1rem 1.1rem;margin:1.4rem 0 0;background:var(--card)}.rolebar p{margin:0;color:var(--mute);flex:1 1 280px}.rolebar strong{color:var(--ink)}
+.rolebar .stamp{margin:.1rem 0 0}
+.tstatus{margin:1.2rem 0 0;padding:.85rem 1rem;border:2px dashed var(--line);font:500 12px/1.5 var(--mono);color:var(--mute)}.tstatus.bad{border-color:#c0392b;color:var(--ink)}.tstatus button{all:unset;cursor:pointer;text-decoration:underline;color:var(--steel)}
+.toc li.tgh{grid-column:1/-1;padding:1.4rem 0 .5rem;color:var(--steel);border-bottom:2px solid var(--ink);letter-spacing:.1em}.toc li.tgh:first-child{padding-top:.6rem}
+.dl2{margin-top:3.2rem;padding-top:2.2rem;border-top:1px solid var(--line);display:grid;gap:1.6rem;align-items:center}@media(min-width:860px){.dl2{grid-template-columns:1fr 1fr;gap:3.4rem}}
+.dl2 h3{margin:.5rem 0 .6rem;font:800 clamp(1.4rem,5vw,1.9rem)/1.15 var(--sans);letter-spacing:-.04em}.dl2 p{color:var(--mute);max-width:52ch;margin:0}.dl2 .mono{color:var(--steel)}
+#work-2 .frame img{aspect-ratio:3/2}
 @media print{.top,.dock,.csnav,.dir,.splash{display:none!important}}
 .sr{position:absolute;left:-9999px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
@@ -1219,7 +1239,7 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 <p>Hi, I'm Fahdil Dagold, a Structural Design Engineer with a background in civil engineering and a particular interest in the analysis and design of reinforced concrete structures.</p>
 <p>My work involves translating architectural concepts into structural systems through modelling, analysis, design and detailing. I use <mark>ProtaStructure</mark> for structural modelling and analysis, and <mark>AutoCAD</mark> for technical drawings, with design experience based on <mark>BS 8110</mark>.</p>
 <div class="cta3"><a class="cbtn c-main" href="#work" data-mag><span class="cl">Explore projects</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a><a class="cbtn c-dl" href="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf" download="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf" data-mag><svg class="ic dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4l4 4 4-4M5 20h14"/></svg><span class="cl">Download portfolio<small class="mono">PDF · 3.6 MB</small></span></a><a class="cbtn c-ct" href="#contact" data-mag><span class="cl">Contact me</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></a></div>
-<p class="mono feat">Featured project / <a href="#work">Triplex residential building</a> · <a href="#case">Read the full case study →</a></p>
+<p class="mono feat">Featured project / <a href="#work">Triplex residential building</a> · <a href="#case">Read the full case study →</a> · <a href="#case" data-goproj="2">Case study 02: terrace →</a></p>
 </div>
 <div class="cwrap"><span class="mono drag-l">Drag things around</span>
 <div class="collage" id="collage" role="group" aria-label="Collage of drawings you can drag around">
@@ -1273,11 +1293,28 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 
 <section id="work" class="chapter"><div class="wide">
 <p class="chn mono">Chapter 03</p><h2 class="ct">Selected work</h2>
-<p class="sub">One project, shown in full: a triplex residential building, and exactly what I did on it.</p>
+<p class="sub">Two projects, and exactly what I did on each.</p>
+<div class="pj" role="tablist" aria-label="Choose a project"><button class="pjc on" type="button" role="tab" aria-selected="true" data-proj="1" aria-controls="work-1"><span class="mono">Project 01</span><strong>Triplex residential building</strong><span class="ts">Reinforced concrete frame on pad footings. 22 sheets.</span><span class="stamps"><span class="stamp p">PERFORMED</span><span class="stamp r">REVIEWED</span></span></button><button class="pjc" type="button" role="tab" aria-selected="false" data-proj="2" aria-controls="work-2"><span class="mono">Project 02</span><strong>Residential terrace, Abuja</strong><span class="ts">35 gridlines of repeating bays. 30 sheets.</span><span class="stamps"><span class="stamp d">DRAFTED</span></span></button></div>
+<div class="work-pane" id="work-1" role="tabpanel">
 <div id="cases"></div>
 <div class="morecase"><p>Want the depth? Every drawing, table and design check from this project is in the full case study.</p><a class="btn2 dk2" href="#case">Read the full case study →</a></div>
 <div class="also"><p class="chn mono">Also in the package</p><h3>The full documentation set.</h3>
 <ul><li>Substructure<span>Foundation layout, sections, column bases</span></li><li>Framing layouts<span>Ground, first, second and roof</span></li><li>Slab reinforcement<span>First and second floor with sections</span></li><li>Beams<span>First, second and roof schedules</span></li><li>Columns<span>Details by level</span></li><li>Staircase<span>Plan T1, sections, reinforcement, stair beam</span></li></ul></div>
+
+</div>
+<div class="work-pane" id="work-2" role="tabpanel" hidden>
+<div class="tstatus" hidden role="status"></div>
+<div class="group mono"><b>DRAFTED</b><span>STRUCTURAL DRAFTING IN AUTOCAD, WITHIN A DESIGN TEAM</span></div>
+<p class="note2" style="margin:0 0 1.6rem">Analysis and member design were carried out by others and are not claimed here. S-00, the general notes and materials sheet, is covered in the case study.</p>
+<div class="cases two"><article class="case rv"><button class="frame" type="button" style="--t:-.6deg" aria-label="Enlarge: Foundation layouts and sections"><img data-img="t1" alt="Foundation layouts and sections" decoding="async"></button><div class="row"><span class="mono">01</span><h3>Foundation layouts and sections</h3><span class="stamp d">DRAFTED</span></div><p>Isolated pad footings and strip foundations set out on 35 gridlines, as an overview at 1:275 and three parts at 1:150, with sections A-A, B-B and C-C.</p><p class="mono m">S-01 to S-03, S-07 · 4 sheets</p><a class="mono more" href="#t-5">Read section 05 →</a></article>
+<article class="case rv"><button class="frame" type="button" style="--t:.6deg" aria-label="Enlarge: Ground floor slab layouts"><img data-img="t4" alt="Ground floor slab layouts" decoding="async"></button><div class="row"><span class="mono">02</span><h3>Ground floor slab layouts</h3><span class="stamp d">DRAFTED</span></div><p>The ground floor slab in three parts, carrying the 150 mm mesh-reinforced slab over 300 mm hardcore and DPM.</p><p class="mono m">S-04 to S-06 · 3 sheets</p><a class="mono more" href="#t-6">Read section 06 →</a></article>
+<article class="case rv"><button class="frame" type="button" style="--t:-.6deg" aria-label="Enlarge: Column bases and columns"><img data-img="t5" alt="Column bases and columns" decoding="async"></button><div class="row"><span class="mono">03</span><h3>Column bases and columns</h3><span class="stamp d">DRAFTED</span></div><p>Column base details BT1 to BT8 and column elevations from foundation to roof apex.</p><p class="mono m">S-08, S-09 · 2 sheets</p><a class="mono more" href="#t-7">Read section 07 →</a></article>
+<article class="case rv"><button class="frame" type="button" style="--t:.6deg" aria-label="Enlarge: Staircase detailing"><img data-img="t7" alt="Staircase detailing" decoding="async"></button><div class="row"><span class="mono">04</span><h3>Staircase detailing</h3><span class="stamp d">DRAFTED</span></div><p>Staircase plan, flight sections and reinforcement for the flights, landings and stair beam.</p><p class="mono m">S-10, S-11 · 2 sheets</p><a class="mono more" href="#t-9">Read section 09 →</a></article>
+<article class="case rv"><button class="frame" type="button" style="--t:-.6deg" aria-label="Enlarge: Floor framing and slab reinforcement"><img data-img="t11" alt="Floor framing and slab reinforcement" decoding="async"></button><div class="row"><span class="mono">05</span><h3>Floor framing and slab reinforcement</h3><span class="stamp d">DRAFTED</span></div><p>First and second floor slab and beam layouts, with slab reinforcement drawn once for the typical bay.</p><p class="mono m">S-12 to S-16, S-18 to S-22 · 10 sheets</p><a class="mono more" href="#t-10">Read section 10 →</a></article>
+<article class="case rv"><button class="frame" type="button" style="--t:.6deg" aria-label="Enlarge: Beam details and roof"><img data-img="t16" alt="Beam details and roof" decoding="async"></button><div class="row"><span class="mono">06</span><h3>Beam details and roof</h3><span class="stamp d">DRAFTED</span></div><p>Beam reinforcement details for the first floor, second floor and roof, and the roof beam grid with cantilever slab strips.</p><p class="mono m">S-17, S-23 to S-29 · 8 sheets</p><a class="mono more" href="#t-13">Read section 13 →</a></article>
+</div>
+<div class="morecase"><p>Want the depth? The materials data, pad schedule, column types and all 18 figures are in the case study.</p><a class="btn2 dk2" href="#case">Read the full case study →</a></div>
+</div>
 </div></section>
 
 
@@ -1286,9 +1323,10 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 
 <section id="case" class="chapter"><div class="wide">
 <p class="chn mono">Chapter 04</p>
-<h2 class="ct">Triplex residential building</h2>
-<p class="sub">The full case study, from the first model to the issued drawing set. Tap any drawing to enlarge it.</p>
-
+<h2 class="ct" id="case-h">Triplex residential building</h2>
+<p class="sub" id="case-s">The full case study, from the first model to the issued drawing set. Tap any drawing to enlarge it.</p>
+<div class="ptabs" role="tablist" aria-label="Case study"><button type="button" role="tab" class="on" aria-selected="true" data-proj="1">01 Triplex</button><button type="button" role="tab" aria-selected="false" data-proj="2">02 Terrace</button></div>
+<div class="proj" id="proj-1">
 <dl class="glance"><div><dt class="mono">Project</dt><dd>Triplex residential building, reinforced concrete frame on pad footings</dd></div><div><dt class="mono">My role</dt><dd>Structural design: modelling, analysis, design and detailing</dd></div><div><dt class="mono">Tools and codes</dt><dd>ProtaStructure 2021, AutoCAD 2024, BS 8110-1997, BS 6399</dd></div><div><dt class="mono">Outcome</dt><dd>22 AutoCAD sheets, checked before issue. Every beam and column check passes (highest 0.99 and 0.94).</dd></div></dl>
 <nav class="toc" id="case-toc" aria-label="Case study contents"><ol><li><a href="#cs-1"><span class="mono">01</span><span class="tt">Project overview</span></a></li>
 <li><a href="#cs-2"><span class="mono">02</span><span class="tt">Structural system</span></a></li>
@@ -1565,8 +1603,164 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 </div>
 <a class="mono toplink" href="#case-toc">↑ Contents</a></article>
 
+
 </div>
-</section>
+<div class="proj" id="proj-2" hidden>
+<div class="tstatus" hidden role="status"></div>
+<dl class="glance"><div><dt class="mono">Project</dt><dd>Residential terrace, Abuja: RC frame on pad footings, 35 gridlines of repeating bays</dd></div><div><dt class="mono">My role</dt><dd>Structural drafting in AutoCAD within a design team</dd></div><div><dt class="mono">Tools and specification</dt><dd>AutoCAD. Grade 25 concrete, BS 4449 steel, BS 4483 fabric</dd></div><div><dt class="mono">Outcome</dt><dd>30 AutoCAD sheets, S-00 to S-29, issued for construction in October 2026</dd></div></dl>
+<div class="rolebar"><span class="stamp d">DRAFTED</span><p>Structural drafting in AutoCAD within a design team. Analysis and member design were carried out by others and are not claimed here. This case study documents a drafting contribution. It does not represent design, checking or approval.</p></div>
+<nav class="toc" id="case-toc-2" aria-label="Case study 02 contents"><ol><li class="tgh mono">Basis</li>
+<li><a href="#t-1"><span class="mono">01</span><span class="tt">Project overview</span></a></li>
+<li><a href="#t-2"><span class="mono">02</span><span class="tt">My role and contribution</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-3"><span class="mono">03</span><span class="tt">How the set is organised</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-4"><span class="mono">04</span><span class="tt">Materials and specification</span><span class="stamp d">DRAFTED</span></a></li>
+<li class="tgh mono">Substructure</li>
+<li><a href="#t-5"><span class="mono">05</span><span class="tt">Foundation layout</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-6"><span class="mono">06</span><span class="tt">Foundation sections and ground slab</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-7"><span class="mono">07</span><span class="tt">Column base reinforcement</span><span class="stamp d">DRAFTED</span></a></li>
+<li class="tgh mono">Frame</li>
+<li><a href="#t-8"><span class="mono">08</span><span class="tt">Column reinforcement</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-9"><span class="mono">09</span><span class="tt">Staircase detailing</span><span class="stamp d">DRAFTED</span></a></li>
+<li class="tgh mono">Floors and roof</li>
+<li><a href="#t-10"><span class="mono">10</span><span class="tt">First floor slab and beam layout</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-11"><span class="mono">11</span><span class="tt">First floor reinforcement and beam details</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-12"><span class="mono">12</span><span class="tt">Second floor layout and slab reinforcement</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-13"><span class="mono">13</span><span class="tt">Second floor and roof beam details</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-14"><span class="mono">14</span><span class="tt">Roof beam layout and roof slab reinforcement</span><span class="stamp d">DRAFTED</span></a></li>
+<li><a href="#t-15"><span class="mono">15</span><span class="tt">Documentation package</span><span class="stamp d">DRAFTED</span></a></li>
+</ol></nav>
+<article class="cs" id="t-1" aria-labelledby="t-1-t"><header class="csh"><span class="mono">Section 01</span><h3 id="t-1-t">Project overview</h3></header>
+<p class="lead2">Residential terrace development, Abuja. Structural drawing set, issued for construction, October 2026.</p>
+<div class="tw spec"><table><thead><tr><th scope="col">Item</th><th scope="col">Detail</th></tr></thead><tbody><tr><th scope="row">Building type</th><td>Residential terrace of repeating units</td></tr>
+<tr><th scope="row">Structural system</th><td>RC frame on pad footings, filled blockwork below slab</td></tr>
+<tr><th scope="row">Levels</th><td>Foundation, ground slab, first floor, second floor, roof</td></tr>
+<tr><th scope="row">Gridlines</th><td>35, repeating bays across the terrace</td></tr>
+<tr><th scope="row">Columns</th><td>230 x 230 mm; 300 x 900 mm at party walls</td></tr>
+<tr><th scope="row">Beams / slabs</th><td>230 x 450 mm beams; 150 mm slabs on every floor</td></tr>
+<tr><th scope="row">Footings</th><td>Eight pad types, BT1 to BT8</td></tr>
+<tr><th scope="row">Ground floor</th><td>150 mm slab, A142 mesh, 300 mm hardcore, DPM</td></tr>
+<tr><th scope="row">Stairs</th><td>RC flights, 200 mm waist, 150 x 300 mm steps</td></tr>
+<tr><th scope="row">Concrete</th><td>Grade 25 throughout; Grade 10 blinding</td></tr>
+<tr><th scope="row">Drawing set</th><td>30 AutoCAD sheets, S-00 to S-29</td></tr>
+</tbody></table></div>
+<h4 class="h4">The brief</h4><p class="lead2" style="margin-top:0">A repeating residential terrace with a layered structural package: foundations and ground slab, three framed levels, a staircase per unit, and a roof beam grid. The set describes one typical bay and repeats it across 35 gridlines.</p><a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-2" aria-labelledby="t-2-t"><header class="csh"><span class="mono">Section 02</span><h3 id="t-2-t">My role and contribution</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">All 30 sheets of the drawing set.</p>
+<div class="rolebar"><p><strong>Structural drafting in AutoCAD within a design team.</strong> Analysis and member design were carried out by others and are not claimed here.</p></div><div class="tw contrib"><table><thead><tr><th scope="col">Area of work</th><th scope="col">Sheets</th><th scope="col">Count</th><th scope="col">Contribution</th></tr></thead><tbody><tr><th scope="row">General notes, materials, cover, blockwork, lintels</th><td>S-00</td><td>1</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Foundation layouts (3 parts)</th><td>S-01 to S-03</td><td>3</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Ground floor slab layouts (3 parts)</th><td>S-04 to S-06</td><td>3</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Foundation and ground slab sections</th><td>S-07</td><td>1</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Column base reinforcement details</th><td>S-08</td><td>1</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Column reinforcement details</th><td>S-09</td><td>1</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Staircase plan, sections and reinforcement</th><td>S-10 to S-11</td><td>2</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">First floor slab and beam layout, slab reinforcement, beam details</th><td>S-12 to S-17</td><td>6</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Second floor slab and beam layout, slab reinforcement, beam details</th><td>S-18 to S-23</td><td>6</td><td><span class="stamp d">DRAFTED</span></td></tr>
+<tr><th scope="row">Roof beam layout, roof slab reinforcement, roof beam details</th><td>S-24 to S-29</td><td>6</td><td><span class="stamp d">DRAFTED</span></td></tr>
+</tbody></table></div>
+<p class="note2">This case study documents a drafting contribution. It does not represent design, checking or approval.</p><a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-3" aria-labelledby="t-3-t"><header class="csh"><span class="mono">Section 03</span><h3 id="t-3-t">How the set is organised</h3></header>
+<ul class="bl"><li>Long plans are split into three parts at 1:150 with an overview strip at 1:275, so each part stays readable.</li><li>Sections and details run at 1:50 and 1:25, with reinforcement drawn on the detail sheets and referenced from the layouts.</li><li>One gridline system (1 to 35) and shared member marks tie foundation, floor and roof sheets together.</li><li>Repeat bays are noted on the reinforcement sheets so a single detailed bay covers the whole terrace.</li></ul>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-4" aria-labelledby="t-4-t"><header class="csh"><span class="mono">Section 04</span><h3 id="t-4-t">Materials and specification</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">The general notes sheet, S-00, which sets out the specification the whole set works to.</p>
+<div class="two"><div><h4 class="h4" style="margin-top:0">Concrete and reinforcement</h4><div class="tw "><table><thead><tr><th scope="col">Item</th><th scope="col">Requirement</th></tr></thead><tbody><tr><th scope="row">Columns, precast</th><td class="num">Grade 25 N/mm²</td></tr>
+<tr><th scope="row">Foundation, floors, beams</th><td class="num">Grade 25 N/mm²</td></tr>
+<tr><th scope="row">Other structural members</th><td class="num">Grade 25 N/mm²</td></tr>
+<tr><th scope="row">Mass concrete</th><td class="num">Grade 15 N/mm²</td></tr>
+<tr><th scope="row">Blinding (lean concrete)</th><td class="num">Grade 10 N/mm², 50 mm</td></tr>
+<tr><th scope="row">Max aggregate / w-c ratio</th><td class="num">20 mm / 0.52</td></tr>
+<tr><th scope="row">Cover: foundation</th><td class="num">50 mm</td></tr>
+<tr><th scope="row">Cover: columns</th><td class="num">30 mm</td></tr>
+<tr><th scope="row">Cover: beams</th><td class="num">25 mm</td></tr>
+<tr><th scope="row">Cover: slabs</th><td class="num">20 mm</td></tr>
+<tr><th scope="row">Reinforcement</th><td class="num">BS 4449; fabric to BS 4483</td></tr>
+<tr><th scope="row">Bar types</th><td class="num">Y high yield, R mild steel</td></tr>
+</tbody></table></div>
+</div><div><h4 class="h4" style="margin-top:0">Blockwork, sitework and timber</h4><div class="tw "><table><thead><tr><th scope="col">Item</th><th scope="col">Requirement</th></tr></thead><tbody><tr><th scope="row">Block mix</th><td class="num">1:6 cement to sand</td></tr>
+<tr><th scope="row">Block curing</th><td class="num">5 days in shade, sprayed 21 days</td></tr>
+<tr><th scope="row">Block strength</th><td class="num">Average of 12 not below 2.76 N/mm²</td></tr>
+<tr><th scope="row">Minimum single block</th><td class="num">2.0 N/mm²</td></tr>
+<tr><th scope="row">Block/column interface</th><td class="num">Mild steel ties every two courses</td></tr>
+<tr><th scope="row">Filled blockwork</th><td class="num">Grade 20 concrete in cavities</td></tr>
+<tr><th scope="row">Site strip</th><td class="num">Turf and topsoil, min 150 mm</td></tr>
+<tr><th scope="row">Fill</th><td class="num">Granular laterite, 150 mm layers</td></tr>
+<tr><th scope="row">Soft pockets</th><td class="num">Removed to firm ground, made up</td></tr>
+<tr><th scope="row">Foundation blinding</th><td class="num">50 mm, immediately at level</td></tr>
+<tr><th scope="row">Roof timber</th><td class="num">Hardwood, seasoned 4 months</td></tr>
+<tr><th scope="row">Timber treatment</th><td class="num">Two coats solignum</td></tr>
+</tbody></table></div>
+</div></div><p class="note2">Also on S-00: discrepancy and dimension notes, construction joints, bar abbreviations (T, B, P, AP, NF, FF, EF) and a lintel schedule by clear span.</p><a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-5" aria-labelledby="t-5-t"><header class="csh"><span class="mono">Section 05</span><h3 id="t-5-t">Foundation layout</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Isolated pad footings and strip foundations set out on the gridlines, drawn as an overview at 1:275 and three parts at 1:150.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 1."><img data-img="t1" width="1600" height="649" alt="Foundation layout, part 1, sheet S-02" decoding="async"></button><figcaption><b>Figure 1.</b> Foundation layout, part 1 (S-02, 1:150).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 2."><img data-img="t2" width="1600" height="361" alt="Foundation layout overview, gridlines 1 to 35, sheet S-01" decoding="async"></button><figcaption><b>Figure 2.</b> Foundation layout overview, gridlines 1 to 35 (S-01, 1:275).</figcaption></figure></div>
+<ul class="bl"><li>Footing marks B1 to B8 and column marks C1 to C5 on every bay.</li><li>Typical bay dimensions repeat: 3315, 2250 and 4440 mm along the grid.</li><li>Party-wall lines carry the heavier footings and larger columns.</li><li>Sections A-A, B-B and C-C are cut for the foundation sections on S-07.</li></ul>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-6" aria-labelledby="t-6-t"><header class="csh"><span class="mono">Section 06</span><h3 id="t-6-t">Foundation sections and ground slab</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Sections through the foundation and ground floor build-up, with the ground slab layout that carries the 150 mm mesh-reinforced slab.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 3."><img data-img="t3" width="1322" height="1356" alt="Foundation and ground slab sections A-A, B-B and C-C, sheet S-07" decoding="async"></button><figcaption><b>Figure 3.</b> Foundation and ground slab sections A-A, B-B, C-C (S-07, 1:50).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 4."><img data-img="t4" width="1600" height="653" alt="Ground floor slab layout, part 2, sheet S-05" decoding="async"></button><figcaption><b>Figure 4.</b> Ground floor slab layout, part 2 (S-05, 1:150).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-7" aria-labelledby="t-7-t"><header class="csh"><span class="mono">Section 07</span><h3 id="t-7-t">Column base reinforcement</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Sheet S-08, scale 1:50.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 5."><img data-img="t5" width="1600" height="1292" alt="Column base details BT1 to BT8: plan, section and reinforcement, sheet S-08" decoding="async"></button><figcaption><b>Figure 5.</b> Column base details BT1 to BT8: plan, section and reinforcement.</figcaption></figure></div>
+<h4 class="h4">Pad schedule as detailed</h4><div class="tw "><table><thead><tr><th scope="col">Mark</th><th scope="col">Plan (mm)</th><th scope="col">Depth</th><th scope="col">Reinforcement</th></tr></thead><tbody><tr><th scope="row">BT1</th><td class="num">1200 x 1200</td><td class="num">400</td><td class="num">2x7 Y12 @200</td></tr>
+<tr><th scope="row">BT2</th><td class="num">1400 x 1400</td><td class="num">400</td><td class="num">2x8 Y12 @200</td></tr>
+<tr><th scope="row">BT3</th><td class="num">1600 x 1600</td><td class="num">400</td><td class="num">2x9 Y12 @200</td></tr>
+<tr><th scope="row">BT4</th><td class="num">1800 x 1800</td><td class="num">500</td><td class="num">2x11 Y12 @175</td></tr>
+<tr><th scope="row">BT5</th><td class="num">1550 x 2135</td><td class="num">450</td><td class="num">2x9 / 2x13 Y12 @175</td></tr>
+<tr><th scope="row">BT6</th><td class="num">1400 x 1400</td><td class="num">450</td><td class="num">2x8 Y12 @200</td></tr>
+<tr><th scope="row">BT7</th><td class="num">1600 x 1600</td><td class="num">450</td><td class="num">2x9 Y12 @200</td></tr>
+<tr><th scope="row">BT8</th><td class="num">1650 x 2235</td><td class="num">450</td><td class="num">2x10 / 2x13 Y12 @175</td></tr>
+</tbody></table></div>
+<p class="note2">BT1 to BT4 are bothways square pads; BT5 to BT8 are rectangular and reinforced top and bottom. All sit on 50 mm blinding.</p><a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-8" aria-labelledby="t-8-t"><header class="csh"><span class="mono">Section 08</span><h3 id="t-8-t">Column reinforcement</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Sheet S-09, scales 1:75 and 1:25.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 6."><img data-img="t6" width="1600" height="1043" alt="Column elevations 01 to 05 from foundation to roof apex, with sections, sheet S-09" decoding="async"></button><figcaption><b>Figure 6.</b> Column elevations 01 to 05 from foundation to roof apex, with sections.</figcaption></figure></div>
+<h4 class="h4">Column types</h4><div class="tw "><table><thead><tr><th scope="col">Column</th><th scope="col">Section (mm)</th><th scope="col">Main bars</th><th scope="col">Links</th></tr></thead><tbody><tr><th scope="row">01, 02, 03</th><td class="num">230 x 230</td><td class="num">4 Y16</td><td class="num">Y10 @175</td></tr>
+<tr><th scope="row">04</th><td class="num">300 x 900</td><td class="num">14 Y16</td><td class="num">Y10 @175</td></tr>
+<tr><th scope="row">05</th><td class="num">230 x 230</td><td class="num">4 Y16</td><td class="num">Y10 @175</td></tr>
+</tbody></table></div>
+<ul class="bl"><li>Storey height 3450 mm clear between 450 mm beams, with 75 mm kickers and 800 mm starter laps at each level.</li><li>Foundation stub of 1800 mm below the ground slab level; column 04 and 05 continue to roof apex level.</li><li>Tighter link spacing is drawn at the lap and joint zones.</li></ul>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-9" aria-labelledby="t-9-t"><header class="csh"><span class="mono">Section 09</span><h3 id="t-9-t">Staircase detailing</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Staircase plan T1 from ground floor to second floor, with flight sections and the reinforcement drawn for the flights, landings and stair beam.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 7."><img data-img="t7" width="1600" height="1260" alt="Staircase plan T1 with sections 1-1, 2-2 and 3-3, sheet S-10" decoding="async"></button><figcaption><b>Figure 7.</b> Staircase plan T1 and sections 1-1, 2-2, 3-3 (S-10, 1:50).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 8."><img data-img="t8" width="1600" height="1357" alt="Staircase reinforcement and stair beam, sheet S-11" decoding="async"></button><figcaption><b>Figure 8.</b> Staircase reinforcement and stair beam (S-11, 1:50 and 1:20).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-10" aria-labelledby="t-10-t"><header class="csh"><span class="mono">Section 10</span><h3 id="t-10-t">First floor slab and beam layout</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">The first floor framing with slab panels P1 to P10 at 150 mm, beams BM 01 to BM 13 at 230 x 450 mm, and the stair void marked in each unit.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 9."><img data-img="t9" width="1600" height="734" alt="First floor slab and beam layout, part 2, sheet S-13" decoding="async"></button><figcaption><b>Figure 9.</b> First floor slab and beam layout, part 2 (S-13, 1:150).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 10."><img data-img="t10" width="1600" height="919" alt="First floor layout overview with sections A-A and B-B, sheet S-12" decoding="async"></button><figcaption><b>Figure 10.</b> First floor layout overview with sections A-A and B-B (S-12, 1:275).</figcaption></figure></div>
+<ul class="bl"><li>Panels P1 to P10 are marked with their thickness and span direction.</li><li>Beams are 230 x 450 mm with the 150 mm slab flange shown in sections A-A and B-B.</li><li>Staircase openings are hatched and coordinated with the stair sheets.</li><li>Column marks C1 to C5 carried through from the foundation sheets.</li></ul>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-11" aria-labelledby="t-11-t"><header class="csh"><span class="mono">Section 11</span><h3 id="t-11-t">First floor reinforcement and beam details</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Slab reinforcement for the typical bay, with a note to repeat as on the other side, and the beam elevations with numbered sections.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 11."><img data-img="t11" width="1600" height="1020" alt="First floor slab reinforcement, sheet S-16" decoding="async"></button><figcaption><b>Figure 11.</b> First floor slab reinforcement (S-16, 1:100).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 12."><img data-img="t12" width="1600" height="1059" alt="First floor beam reinforcement details, Beams 01 to 14, sheet S-17" decoding="async"></button><figcaption><b>Figure 12.</b> First floor beam reinforcement details, Beams 01 to 14 (S-17).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-12" aria-labelledby="t-12-t"><header class="csh"><span class="mono">Section 12</span><h3 id="t-12-t">Second floor layout and slab reinforcement</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">The second floor follows the first floor grid, with panels up to P14 at 150 mm and slab steel drawn once for the typical bay.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 13."><img data-img="t13" width="1600" height="646" alt="Second floor slab and beam layout, part 2, sheet S-19" decoding="async"></button><figcaption><b>Figure 13.</b> Second floor slab and beam layout, part 2 (S-19, 1:150).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 14."><img data-img="t14" width="1600" height="1035" alt="Second floor slab reinforcement, sheet S-22" decoding="async"></button><figcaption><b>Figure 14.</b> Second floor slab reinforcement (S-22, 1:100).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-13" aria-labelledby="t-13-t"><header class="csh"><span class="mono">Section 13</span><h3 id="t-13-t">Second floor and roof beam details</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">Beam elevations with top and bottom bars, link spacing and numbered sections. Second floor Beams 01 to 12 and roof Beams 01 to 10.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 15."><img data-img="t15" width="1600" height="1036" alt="Second floor beam reinforcement details, sheet S-23" decoding="async"></button><figcaption><b>Figure 15.</b> Second floor beam reinforcement details (S-23).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 16."><img data-img="t16" width="1600" height="1061" alt="Roof beam reinforcement details, sheet S-29" decoding="async"></button><figcaption><b>Figure 16.</b> Roof beam reinforcement details (S-29).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-14" aria-labelledby="t-14-t"><header class="csh"><span class="mono">Section 14</span><h3 id="t-14-t">Roof beam layout and roof slab reinforcement</h3><span class="stamp d">DRAFTED</span></header>
+<p class="lead2">A roof beam grid with cantilever slab strips P1 and P2 at 150 mm, and the slab steel for the cantilever edges. Structural roof timber is specified in the general notes.</p>
+<div class="fgs "><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 17."><img data-img="t17" width="1600" height="653" alt="Roof beam layout, part 2, sheet S-25" decoding="async"></button><figcaption><b>Figure 17.</b> Roof beam layout, part 2 (S-25, 1:150).</figcaption></figure><figure class="fg"><button class="fgb" type="button" aria-label="Enlarge: Figure 18."><img data-img="t18" width="1600" height="978" alt="Roof slab reinforcement, sheet S-28" decoding="async"></button><figcaption><b>Figure 18.</b> Roof slab reinforcement (S-28, 1:100).</figcaption></figure></div>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+<article class="cs" id="t-15" aria-labelledby="t-15-t"><header class="csh"><span class="mono">Section 15</span><h3 id="t-15-t">Documentation package</h3><span class="stamp d">DRAFTED</span></header>
+<div class="tw pkg"><table><thead><tr><th scope="col">Package</th><th scope="col">Sheets</th></tr></thead><tbody><tr><th scope="row">General notes</th><td>S-00</td></tr>
+<tr><th scope="row">Foundation layouts and sections</th><td>S-01 to S-03, S-07</td></tr>
+<tr><th scope="row">Ground floor slab layouts</th><td>S-04 to S-06</td></tr>
+<tr><th scope="row">Column bases and columns</th><td>S-08, S-09</td></tr>
+<tr><th scope="row">Staircase</th><td>S-10, S-11</td></tr>
+<tr><th scope="row">First floor</th><td>S-12 to S-17</td></tr>
+<tr><th scope="row">Second floor</th><td>S-18 to S-23</td></tr>
+<tr><th scope="row">Roof</th><td>S-24 to S-29</td></tr>
+<tr><th scope="row"><strong>Total</strong></th><td><strong>30 AutoCAD sheets</strong></td></tr>
+</tbody></table></div>
+<h4 class="h4">What this shows</h4><ul class="bl"><li>Foundation to roof documented in one coordinated set.</li><li>One gridline and member-mark system across 30 sheets.</li><li>Reinforcement details drawn for every structural element.</li></ul>
+<a class="mono toplink" href="#case-toc-2">↑ Contents</a></article>
+</div>
+</div></section>
 
 
 <section id="toolbox" class="chapter"><div class="wide">
@@ -1581,7 +1775,7 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 <section id="download" class="chapter"><div class="wide">
 <p class="chn mono">Chapter 06</p>
 <h2 class="ct">The portfolio</h2>
-<p class="sub">The complete structural engineering portfolio, as a PDF.</p>
+<p class="sub">Both portfolio documents, as PDFs.</p>
 
 <div class="dl"><a class="cover" href="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf" target="_blank" rel="noopener" aria-label="Open the PDF portfolio"><img data-img="hero" width="1200" height="592" alt="Cover of the portfolio: ProtaStructure 3D model" loading="lazy"></a>
 <div><span class="mono">PDF · 21 pages · 3.6 MB</span><h3>Structural Engineering Portfolio</h3>
@@ -1591,6 +1785,7 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 </div>
 </div>
 
+<div class="dl2"><div><span class="mono">PDF · 14 pages · 6.7 MB</span><h3>Case Study 02: Residential terrace, Abuja</h3><p>A structural drafting set of 30 AutoCAD sheets (S-00 to S-29), with the pad schedule, column types, materials data and every drawing.</p></div><div class="cta3 dlr"><a class="cbtn c-main" href="Terrace_Case_Study_Full.pdf" download="Fahdil_Dagold_Case_Study_02_Residential_Terrace.pdf" data-mag><span class="cl">Download case study 02</span><svg class="ic dl" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4l4 4 4-4M5 20h14"/></svg></a><a class="cbtn c-ct" href="Terrace_Case_Study_Full.pdf" target="_blank" rel="noopener" data-mag><span class="cl">Open in a new tab</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
 </div>
 </section>
 
@@ -1609,6 +1804,7 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 <div class="tcell rv" style="--i:4"><span class="tl mono">Alternative</span><a class="tv mono2" href="tel:+2349034083138">0903 408 3138</a><div class="tact"><button class="cact" type="button" data-copy="09034083138" data-what="Phone number">Copy</button><a class="cact pri" href="tel:+2349034083138">Call</a><a class="cact" href="https://wa.me/2349034083138?text=Hello%20Fahdil%2C%20I%20saw%20your%20structural%20engineering%20portfolio." target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
 <div class="tcell rv" style="--i:5"><span class="tl mono">LinkedIn</span><a class="tv" href="https://linkedin.com/in/fahdil-dagold-029435222" target="_blank" rel="noopener noreferrer">linkedin.com/in/fahdil-dagold-029435222</a><div class="tact"><a class="cact" href="https://linkedin.com/in/fahdil-dagold-029435222" target="_blank" rel="noopener noreferrer">Open profile</a></div></div>
 <div class="tcell rv" style="--i:6"><span class="tl mono">Portfolio</span><strong class="tv">Structural Engineering Portfolio</strong><span class="ts">PDF · 21 pages · 3.6 MB</span><div class="tact"><a class="cact pri" href="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf" download="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf">Download</a><a class="cact" href="Fahdil_Dagold_Structural_Engineering_Portfolio.pdf" target="_blank" rel="noopener">Open</a></div></div>
+<div class="tcell rv" style="--i:7"><span class="tl mono">Case study 02</span><strong class="tv">Residential terrace, Abuja</strong><span class="ts">PDF · 14 pages · 6.7 MB</span><div class="tact"><a class="cact pri" href="Terrace_Case_Study_Full.pdf" download="Fahdil_Dagold_Case_Study_02_Residential_Terrace.pdf">Download</a><a class="cact" href="Terrace_Case_Study_Full.pdf" target="_blank" rel="noopener">Open</a></div></div>
 </div>
 <form class="msg rv" id="msgform" novalidate aria-labelledby="msg-t">
 <h3 class="mt" id="msg-t">Send a message</h3>
@@ -1628,7 +1824,7 @@ a.tv{background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repea
 <nav class="dir" id="dir" aria-label="Directory">
 <a href="#about"><span><b>About</b><em>Profile and what I do</em></span><span class="mono">02</span></a>
 <a href="#work"><span><b>Selected work</b><em>What I did on the project</em></span><span class="mono">03</span></a>
-<a href="#case"><span><b>Triplex case study</b><em>15 sections, from model to drawings</em></span><span class="mono">04</span></a>
+<a href="#case"><span><b>Case studies</b><em>Triplex and terrace, 15 sections each</em></span><span class="mono">04</span></a>
 <a href="#toolbox"><span><b>Technical expertise</b><em>Software, codes and skills</em></span><span class="mono">05</span></a>
 <a href="#download"><span><b>The portfolio</b><em>Download the PDF</em></span><span class="mono">↓</span></a>
 <a href="#contact"><span><b>Contact</b><em>Email, phone and WhatsApp</em></span><span class="mono">→</span></a>
@@ -30940,6 +31136,7 @@ PhEJvOy8M9k+3g6k978N23V+TsdCd24/pob7b9vD7v8AyzvfOaO/SEd94fCEybO7H/A//9k=`};for(v
 var NAME={hero:"3D model",s1:"First floor",s2:"Second floor",s3:"Roof",anal:"Frame model",slab1:"Slab 1F",slab2:"Slab 2F",fplan:"Foundation",flay:"Footings",fsec:"Sections",fbase:"Column bases",beam1:"Beams 1F",beam2:"Beams 2F",stair1:"Stair plan",stair2:"Stair steel"};
 var CAP={hero:"Fig. 1 ProtaStructure 3D model: pad footings, columns, beams, slabs and wall panels.",s1:"Fig. 2 First floor plan.",s2:"Fig. 3 Second floor plan.",s3:"Fig. 4 Roof plan.",anal:"Fig. 9 Analytical (frame) model generated by ProtaStructure.",slab1:"Fig. 10 First floor slab reinforcement layout, panels P1 to P13.",slab2:"Fig. 11 Second floor slab reinforcement layout, panels P1 to P12.",fplan:"Fig. 12 ProtaStructure foundation plan: isolated pad footing under every column.",flay:"Fig. 13 Foundation layout: footing marks B1 to B5 under column marks C1 and C2.",fsec:"Fig. 14 Sections A-A and B-B through the foundation, with 50 mm blinding.",fbase:"Fig. 15 Column base details BT1 to BT5.",beam1:"Fig. 17 First floor beam reinforcement schedule and sections.",beam2:"Fig. 18 Second floor beam reinforcement details.",stair1:"Fig. 19 Staircase plan T1, ground floor to second floor, with sections 1-1, 2-2, 3-3.",stair2:"Fig. 20 Staircase reinforcement and stair beam."};
 Object.assign(CAP,{fig1:"Figure 1. ProtaStructure 3D model: pad footings, 230 x 230 mm columns, beams, slabs and wall panels.",c5:"Figure 5. Column sections: 230 x 230 mm.",c6:"Figure 6. Beam sections: 230 x 450 mm and 230 x 600 mm.",c7:"Figure 7. Slab thickness: 150 mm.",fig8:"Figure 8. 3D model: pad footings, columns, beams, slabs and wall panels (translucent red).",fig16:"Figure 16. Column details by level.",lg:"Ground floor layout.",l1:"First floor layout.",l2:"Second floor layout.",lr:"Roof layout."});
+Object.assign(CAP,{"t1": "Figure 1. Foundation layout, part 1 (S-02, 1:150).", "t2": "Figure 2. Foundation layout overview, gridlines 1 to 35 (S-01, 1:275).", "t3": "Figure 3. Foundation and ground slab sections A-A, B-B, C-C (S-07, 1:50).", "t4": "Figure 4. Ground floor slab layout, part 2 (S-05, 1:150).", "t5": "Figure 5. Column base details BT1 to BT8: plan, section and reinforcement.", "t6": "Figure 6. Column elevations 01 to 05 from foundation to roof apex, with sections.", "t7": "Figure 7. Staircase plan T1 and sections 1-1, 2-2, 3-3 (S-10, 1:50).", "t8": "Figure 8. Staircase reinforcement and stair beam (S-11, 1:50 and 1:20).", "t9": "Figure 9. First floor slab and beam layout, part 2 (S-13, 1:150).", "t10": "Figure 10. First floor layout overview with sections A-A and B-B (S-12, 1:275).", "t11": "Figure 11. First floor slab reinforcement (S-16, 1:100).", "t12": "Figure 12. First floor beam reinforcement details, Beams 01 to 14 (S-17).", "t13": "Figure 13. Second floor slab and beam layout, part 2 (S-19, 1:150).", "t14": "Figure 14. Second floor slab reinforcement (S-22, 1:100).", "t15": "Figure 15. Second floor beam reinforcement details (S-23).", "t16": "Figure 16. Roof beam reinforcement details (S-29).", "t17": "Figure 17. Roof beam layout, part 2 (S-25, 1:150).", "t18": "Figure 18. Roof slab reinforcement (S-28, 1:100)."});
 var $=function(s,c){return(c||document).querySelector(s)},$$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
 function img(k,a){return'<img data-img="'+k+'" alt="'+(a||CAP[k]||"")+'" decoding="async">'}
 /* data */
@@ -30992,12 +31189,12 @@ $$(".tg").forEach(function(b){b.onclick=function(){tool(+b.dataset.i)}});tool(0)
 var SK=[["Skill 01","Modelling and analysis",["ProtaStructure modelling and structural analysis","3D structural and analytical models","Load cases, combinations and design checks"]],["Skill 02","Reinforced concrete design",["Slab design and reinforcement","Beam and column design","Pad footing and foundation design"]],["Skill 03","Detailing and drawings",["AutoCAD structural detailing","Architectural drawing interpretation","Structural documentation"]],["Skill 04","Review and site",["Exposure to design reviews","Exposure to site supervision"]]];
 $("#skills").innerHTML=SK.map(function(s){return'<article class="sk rv"><span class="mono">'+s[0]+'</span><h3>'+s[1]+'</h3><ul>'+s[2].map(function(x){return"<li>"+x+"</li>"}).join("")+"</ul></article>"}).join("");
 /* images */
-var lio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=e.target;i.src=IMG[i.dataset.img];lio.unobserve(i)}})},{rootMargin:"900px 700px"});$$("img[data-img]").forEach(function(i){lio.observe(i)});
+var lio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var i=e.target,s=imgSrc(i.dataset.img);if(s){i.src=s;lio.unobserve(i)}}})},{rootMargin:"900px 700px"});$$("img[data-img]").forEach(function(i){lio.observe(i)});
 /* lightbox */
 var lb=$("#lb"),li=$("img",lb);
-var ORDER=["hero","fig1","s1","s2","s3","c5","c6","c7","fig8","anal","slab1","slab2","fplan","flay","fsec","fbase","fig16","lg","l1","l2","lr","beam1","beam2","stair1","stair2"],cur=0;
-function show(i){cur=(i+ORDER.length)%ORDER.length;var k=ORDER[cur];li.classList.remove("z");li.src=IMG[k];li.alt=CAP[k]||"";$("#lbcap").textContent=CAP[k]||"";$("#lbc").textContent=(cur+1)+" / "+ORDER.length}
-function open(k){show(Math.max(0,ORDER.indexOf(k)));if(!lb.open)lb.showModal();$("#lbx").focus({preventScroll:true})}
+var ORDER1=["hero","fig1","s1","s2","s3","c5","c6","c7","fig8","anal","slab1","slab2","fplan","flay","fsec","fbase","fig16","lg","l1","l2","lr","beam1","beam2","stair1","stair2"],ORDER2=["t1","t2","t3","t4","t5","t6","t7","t8","t9","t10","t11","t12","t13","t14","t15","t16","t17","t18"],ORDER=ORDER1,cur=0;
+function show(i){cur=(i+ORDER.length)%ORDER.length;var k=ORDER[cur];li.classList.remove("z");li.src=imgSrc(k);li.alt=CAP[k]||"";$("#lbcap").textContent=CAP[k]||"";$("#lbc").textContent=(cur+1)+" / "+ORDER.length}
+function open(k){ORDER=ORDER2.indexOf(k)>=0?ORDER2:ORDER1;show(Math.max(0,ORDER.indexOf(k)));if(!lb.open)lb.showModal();$("#lbx").focus({preventScroll:true})}
 $("#lbp").onclick=function(){show(cur-1)};$("#lbn").onclick=function(){show(cur+1)};
 lb.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")show(cur-1);if(e.key==="ArrowRight")show(cur+1)});
 var tx0=0;lb.addEventListener("touchstart",function(e){tx0=e.changedTouches[0].clientX},{passive:true});
@@ -31047,11 +31244,29 @@ $("#next").onclick=function(){var y=scrollY+120,t=null;for(var i=0;i<secs.length
 function onS(){var on=scrollY>260;top.classList.toggle("gone",on);dock.classList.toggle("on",on);if(on)dir.classList.remove("top2");var r=$("#case").getBoundingClientRect();$("#csnav").classList.toggle("on",on&&r.top<innerHeight*.45&&r.bottom>innerHeight*.7)}
 addEventListener("scroll",onS,{passive:true});onS();
 var wio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");$$(".scrolls img[data-img]").forEach(function(i){if(!i.getAttribute("src"))i.src=IMG[i.dataset.img]});wio.unobserve(e.target)}})},{threshold:.2});wio.observe($(".wash"));
-var cs=$$("article.cs"),csi=0;
-function csSet(i){csi=i;$("#csn").textContent=String(i+1).padStart(2,"0");$("#cst").textContent=$("h3",cs[i]).textContent}
-var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)csSet(cs.indexOf(e.target))})},{rootMargin:"-45% 0px -50% 0px"});cs.forEach(function(a){cio.observe(a)});
+var proj=1,cs=$$("#proj-1 article.cs"),csi=0;
+function imgSrc(k){return IMG[k]||(window.TERRACE_IMG&&window.TERRACE_IMG[k])}
+function csSet(i){if(!cs[i])return;csi=i;$("#csn").textContent=String(i+1).padStart(2,"0");$("#cst").textContent=$("h3",cs[i]).textContent}
+var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)csSet(cs.indexOf(e.target))})},{rootMargin:"-45% 0px -50% 0px"});
+function csBind(){cio.disconnect();cs=$$("#proj-"+proj+" article.cs");cs.forEach(function(a){cio.observe(a)});csSet(0)}
+csBind();
 function csGo(i){i=Math.max(0,Math.min(cs.length-1,i));cs[i].scrollIntoView({behavior:"smooth"})}
 $("#csp").onclick=function(){csGo(csi-1)};$("#csx").onclick=function(){csGo(csi+1)};
+/* projects: switcher and lazy-loaded terrace drawings */
+var tPromise=null;
+function tmsg(h,bad){$$(".tstatus").forEach(function(el){if(!h){el.hidden=true;return}el.hidden=false;el.className="tstatus"+(bad?" bad":"");el.innerHTML=h})}
+function refreshT(){$$("#proj-2 img[data-img],#work-2 img[data-img]").forEach(function(i){if(!i.getAttribute("src")){lio.unobserve(i);lio.observe(i)}})}
+function loadTerrace(){if(window.TERRACE_IMG){refreshT();return Promise.resolve()}if(tPromise)return tPromise;tmsg("Loading the terrace drawings...",false);
+tPromise=new Promise(function(res,rej){var s=document.createElement("script");s.src="terrace-data.js";s.onload=function(){tmsg("");refreshT();res()};s.onerror=function(){tPromise=null;tmsg('The terrace drawings could not load. Make sure <b>terrace-data.js</b> is uploaded next to index.html, then <button type="button" id="tretry">try again</button>.',true);rej()};document.head.appendChild(s)});return tPromise}
+function setProject(n){proj=n;
+$$("[data-proj]").forEach(function(b){var on=+b.dataset.proj===n;b.classList.toggle("on",on);b.setAttribute("aria-selected",on)});
+$("#work-1").hidden=n!==1;$("#work-2").hidden=n!==2;$("#proj-1").hidden=n!==1;$("#proj-2").hidden=n!==2;
+$("#case-h").textContent=n===1?"Triplex residential building":"Residential terrace, Abuja";
+$("#case-s").textContent=n===1?"The full case study, from the first model to the issued drawing set. Tap any drawing to enlarge it.":"Case Study 02: a structural drafting set of 30 sheets for a repeating terrace. Tap any drawing to enlarge it.";
+$("#csl").setAttribute("href",n===1?"#case-toc":"#case-toc-2");csBind();
+if(n===2)loadTerrace().catch(function(){})}
+document.addEventListener("click",function(e){var b=e.target.closest("[data-proj]");if(b){setProject(+b.dataset.proj);return}var g=e.target.closest("[data-goproj]");if(g){setProject(+g.dataset.goproj);return}if(e.target.id==="tretry")loadTerrace().catch(function(){})});
+$$("[data-proj='2']").forEach(function(b){["pointerenter","focus"].forEach(function(t){b.addEventListener(t,function(){loadTerrace().catch(function(){})},{once:true})})});
 /* chapter 7: copy buttons, message form, magnetic buttons */
 var toast=$("#toast"),tt;
 function say(m){toast.textContent=m;toast.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove("on")},2200)}
